@@ -1,0 +1,38 @@
+{
+  "name": "lecture-dirigee",
+  "version": "1.0.0",
+  "description": "Application web interactive pour la lecture dirigée sur TBI/VPI",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000 || python -m SimpleHTTPServer 8000",
+    "serve": "npx http-server -p 8000 -o"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VOTRE-USERNAME/lecture-dirigee.git"
+  },
+  "keywords": [
+    "education",
+    "lecture",
+    "TBI",
+    "VPI",
+    "pedagogie",
+    "edtech",
+    "accessibilite",
+    "dyslexie",
+    "CE2",
+    "CM1",
+    "CM2",
+    "ULIS",
+    "comprehension",
+    "lecture-dirigee"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/VOTRE-USERNAME/lecture-dirigee/issues"
+  },
+  "homepage": "https://github.com/VOTRE-USERNAME/lecture-dirigee#readme",
+  "devDependencies": {},
+  "dependencies": {}
+}
